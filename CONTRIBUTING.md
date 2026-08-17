@@ -6,7 +6,7 @@ flow, and the rules we follow for commits and PRs.
 ## Setup
 
 You need a working Redmine 6.x checkout to run the test suite. The plugin
-itself only needs Ruby >= 3.2.
+itself only needs Ruby >= 3.3.
 
 ```bash
 # Clone Redmine somewhere
@@ -30,7 +30,7 @@ bundle exec rails server
 
 ```bash
 # Lint
-gem install rubocop --version '~> 1.71'
+gem install rubocop --version '1.89.0'
 rubocop
 
 # Tests (from the Redmine root, with this plugin in plugins/)

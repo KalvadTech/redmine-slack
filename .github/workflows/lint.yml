@@ -14,10 +14,10 @@ jobs:
 
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.3'
+          ruby-version: '3.4'
 
       - name: Install rubocop
-        run: gem install rubocop --version '~> 1.71' --no-document
+        run: gem install rubocop --version '1.89.0' --no-document
 
       - name: Run rubocop
         run: rubocop --format github

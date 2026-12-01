@@ -30,7 +30,7 @@ bundle exec rails server
 
 ```bash
 # Lint
-gem install rubocop --version '1.89.0'
+gem install rubocop --version '1.93.0'
 rubocop
 
 # Tests (from the Redmine root, with this plugin in plugins/)

@@ -7,7 +7,7 @@ Redmine::Plugin.register :redmine_kalvad_slack do
   author 'Kalvad'
   url 'https://github.com/KalvadTech/redmine-slack'
   author_url 'https://kalvad.com'
-  description 'Slack incoming-webhook notifications for Redmine 6.x.'
+  description 'Slack incoming-webhook notifications for Redmine 6.1 and 7.0.'
   version RedmineKalvadSlack::VERSION
   requires_redmine version_or_higher: '6.1.0'
 

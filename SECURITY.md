@@ -3,7 +3,7 @@
 ## Supported versions
 
 We support the latest minor release of `redmine_kalvad_slack` running on a
-supported Redmine 6.x release.
+supported Redmine 6.1 or 7.0 release.
 
 | Version | Supported |
 | ------- | --------- |

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Redmine 7.0 compatibility (Rails 8.1, Minitest 6). Tests now stub via Mocha
+  instead of Minitest's removed `minitest/mock`. Plugin code and migrations
+  unchanged; requires_redmine floor stays at 6.1.0.
+
 ## 0.2.0
 
 Breaking. Configuration model rewritten. Minimum Redmine bumped to 6.1.

@@ -4,11 +4,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Redmine](https://img.shields.io/badge/Redmine-%E2%89%A56.1-c61b1b.svg)](https://www.redmine.org/)
 
-Slack incoming-webhook notifications for Redmine 6.x.
+Slack incoming-webhook notifications for Redmine 6.1 and 7.0.
 
 A focused, opinionated rewrite inspired by
 [`alphanodes/redmine_messenger`](https://github.com/alphanodes/redmine_messenger).
-Slack only, Redmine 6 only, zero extra runtime gem dependencies, fire-and-forget
+Slack only, zero extra runtime gem dependencies, fire-and-forget
 delivery. Configuration is fully per-project: there is no global plugin
 settings page.
 
@@ -27,8 +27,8 @@ settings page.
 
 | Component | Version       |
 | --------- | ------------- |
-| Redmine   | >= 6.1.0      |
-| Rails     | 7.2           |
+| Redmine   | >= 6.1.0 (6.1 and 7.0 tested) |
+| Rails     | 7.2 (Redmine 6.1), 8.1 (Redmine 7.0) |
 | Ruby      | >= 3.3        |
 | Slack     | Incoming webhooks (legacy `attachments` payload) |
 
@@ -148,7 +148,7 @@ non-blank and not `-`.
 gem install rubocop --version '1.93.0'
 rubocop
 
-# Tests (requires a Redmine 6 checkout with this plugin under plugins/)
+# Tests (requires a Redmine 6.1 or 7.0 checkout with this plugin under plugins/)
 bundle exec rake redmine:plugins:test NAME=redmine_kalvad_slack
 ```
 

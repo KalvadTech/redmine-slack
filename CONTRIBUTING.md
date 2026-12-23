@@ -5,14 +5,14 @@ flow, and the rules we follow for commits and PRs.
 
 ## Setup
 
-You need a working Redmine 6.x checkout to run the test suite. The plugin
+You need a working Redmine 6.1 or 7.0 checkout to run the test suite. The plugin
 itself only needs Ruby >= 3.3.
 
 ```bash
 # Clone Redmine somewhere
 git clone https://github.com/redmine/redmine.git ~/redmine
 cd ~/redmine
-git checkout 6.1-stable
+git checkout 6.1-stable # or 7.0-stable
 
 # Symlink or clone this plugin into Redmine's plugins directory
 ln -s <path-to-this-repo> plugins/redmine_kalvad_slack
